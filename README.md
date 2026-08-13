@@ -31,9 +31,9 @@ Production files adapted to [PCBWay](https://www.pcbway.com/) recommendations is
 
 **Firmware**
 
-As this is a new MCU family I could only get the *STMicroelectronics* original software
-and hardware to work with flashing the device. *SEGGER's J-Link* Debug Probe will also
-probably support this MCU family.
+As this is a new MCU family the latest *GIT* version of [stlink](https://github.com/stlink-org/stlink) is needed to flash
+this MCU. If this is not available the *STMicroelectronics* original software can be used. [OpenOCD](https://openocd.org/)
+does not yet support this MCU familiy.
 
 In the *firmware* folder there is a project file for *CubeMX2*. By opening this file
 it as matter of generate the *CMake* project files.
